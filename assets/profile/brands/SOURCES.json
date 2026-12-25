@@ -1,0 +1,21 @@
+{
+  "figma": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/figma/figma-original.svg",
+  "photoshop": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/photoshop/photoshop-original.svg",
+  "illustrator": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/illustrator/illustrator-original.svg",
+  "indesign": "https://svgl.app/library/indesign.svg",
+  "xd": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/xd/xd-original.svg",
+  "sketch": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/sketch/sketch-original.svg",
+  "ideogram": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/ideogram.svg",
+  "claude": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg",
+  "claudecode": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claudecode-color.svg",
+  "chatgpt": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openai.svg",
+  "antigravity": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg",
+  "codex": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/codex-color.svg",
+  "html5": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/html5/html5-original.svg",
+  "css3": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/css3/css3-original.svg",
+  "bootstrap": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/bootstrap/bootstrap-original.svg",
+  "supabase": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/supabase/supabase-original.svg",
+  "firebase": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/firebase/firebase-original.svg",
+  "react": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/react/react-original.svg",
+  "typescript": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/typescript/typescript-original.svg"
+}
