@@ -2,13 +2,13 @@
 (()=>{
  const q=s=>document.querySelector(s), qa=s=>[...document.querySelectorAll(s)];
  const rail=q('#project-list'), landing=q('.landing'), reduced=matchMedia('(prefers-reduced-motion:reduce)');
- const ease=(x)=>1-Math.pow(1-x,3);
+ const ease=(x)=>1-Math.pow(1-x,2);
  function countStats(){
    if(reduced.matches)return;
    qa('[data-count]').forEach(el=>{
      if(el.dataset.counted==='yes')return;
      el.dataset.counted='yes';const final=parseInt(el.dataset.count,10);let begin;
-     function tick(t){if(begin===undefined)begin=t;let f=Math.min(1,(t-begin)/560);el.textContent=Math.round(ease(f)*final)+'+';if(f<1)requestAnimationFrame(tick);else el.textContent=el.dataset.count}
+     function tick(t){if(begin===undefined)begin=t;let f=Math.min(1,(t-begin)/1100);el.textContent=Math.round(ease(f)*final)+'+';if(f<1)requestAnimationFrame(tick);else el.textContent=el.dataset.count}
      requestAnimationFrame(tick);
    });
  }
