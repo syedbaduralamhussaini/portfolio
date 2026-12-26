@@ -186,7 +186,7 @@
             <div class="achievement-heading"><h3>Key achievements</h3><span class="section-line"></span></div>
             <div class="stats-grid">
               <template x-for="(stat,i) in stats" :key="stat.label">
-                <article class="stat-block" :style="'--i:'+i"><strong x-text="stat.value" :data-count="stat.value"></strong><p x-text="stat.label"></p></article>
+                <article class="stat-block" :style="'--i:'+i"><strong x-text="stat.value" :data-count="stat.value" aria-hidden="true"></strong><span class="sr-only" x-text="stat.value"></span><p x-text="stat.label"></p></article>
               </template>
             </div>
           </div>
@@ -828,9 +828,10 @@
   <!-- Alpine App State Implementation -->
   <script src="assets/js/portfolio.js"></script>
   <script src="assets/js/cinematic.js" defer></script>
-  <script src="assets/js/scroll-story.js" defer></script>
+  <script src="assets/js/scroll-story.js?v=7-counter-fix" defer></script>
   <script src="assets/js/connected-journey.js" defer></script>
   <script src="assets/js/chapter-motion.js" defer></script>
+  <script src="assets/js/achievement-counters.js" defer></script>
 </body>
 
 </html>
